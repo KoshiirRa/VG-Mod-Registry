@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "id": "customequipment",
+      "name": "CustomEquipment",
+      "releases": [
+        {
+          "version": "0.9.2",
+          "bepInExMajor": 5,
+          "verifiedGameVersions": [],
+          "requires": [],
+          "asset": {
+            "name": "CustomEquipment.dll",
+            "url": "https://github.com/KoshiirRa/VG-Modpack/releases/download/v0.9.2/CustomEquipment.dll",
+            "sizeBytes": 23040,
+            "sha256": "a0404155f62603efa332e5caa9f37d5b17cf103a1c7693181a2f6531259e3fa7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "customoutposts",
+      "name": "CustomOutposts",
+      "releases": [
+        {
+          "version": "0.9.2",
+          "bepInExMajor": 5,
+          "verifiedGameVersions": [],
+          "requires": [],
+          "asset": {
+            "name": "CustomOutposts.dll",
+            "url": "https://github.com/KoshiirRa/VG-Modpack/releases/download/v0.9.2/CustomOutposts.dll",
+            "sizeBytes": 188928,
+            "sha256": "298c326eddfd28162d7eaad66b6223b404fba48bb5bf78ff30b1d778daa86f10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "echoenhanced",
+      "name": "EchoEnhanced",
+      "releases": [
+        {
+          "version": "0.9.2",
+          "bepInExMajor": 5,
+          "verifiedGameVersions": [],
+          "requires": [
+            "echomonitor"
+          ],
+          "asset": {
+            "name": "EchoEnhanced.dll",
+            "url": "https://github.com/KoshiirRa/VG-Modpack/releases/download/v0.9.2/EchoEnhanced.dll",
+            "sizeBytes": 260608,
+            "sha256": "8dd5b3e5dd4d771019cbeb528a940028194071d9bba181649be572f8d3ed1a9c"
+          }
+        }
+      ]
+    },
+    {
+      "id": "echomonitor",
+      "name": "EchoMonitor",
+      "releases": [
+        {
+          "version": "0.9.2",
+          "bepInExMajor": 5,
+          "verifiedGameVersions": [],
+          "requires": [],
+          "asset": {
+            "name": "EchoMonitor.dll",
+            "url": "https://github.com/KoshiirRa/VG-Modpack/releases/download/v0.9.2/EchoMonitor.dll",
+            "sizeBytes": 563200,
+            "sha256": "ef93ddbb1cc0ab274018bf2f51ae3b92550953d70db680f6add10adb38f466f8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "outpostleasing",
+      "name": "OutpostLeasing",
+      "releases": [
+        {
+          "version": "0.9.2",
+          "bepInExMajor": 5,
+          "verifiedGameVersions": [],
+          "requires": [],
+          "asset": {
+            "name": "OutpostLeasing.dll",
+            "url": "https://github.com/KoshiirRa/VG-Modpack/releases/download/v0.9.2/OutpostLeasing.dll",
+            "sizeBytes": 48128,
+            "sha256": "900ef25cbbc37794746d455f8b4a908fb8118dde577c2e0925f12bc9550532f7"
+          }
+        }
+      ]
+    }
+  ]
+}
